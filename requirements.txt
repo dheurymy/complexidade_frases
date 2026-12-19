@@ -1,0 +1,13 @@
+# datasets 4.x removeu o suporte a scripts de carregamento (trust_remote_code),
+# que o ruanchaves/porsimplessent exige. Por isso a versão fica abaixo de 4.
+datasets<4
+pandas
+numpy
+scikit-learn
+torch
+transformers
+accelerate
+huggingface_hub
+safetensors
+scipy
+matplotlib

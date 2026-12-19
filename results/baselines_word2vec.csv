@@ -1,0 +1,5 @@
+modelo,cenario,acuracia,f1_macro,qwk
+"Word2Vec + SVM linear (porta de identidade + direção, C=0.0001)",alterados,0.7017543859649122,0.701253768155659,0.4035087719298246
+"Word2Vec + Regressão Logística (porta de identidade + direção, C=0.001)",alterados,0.7007797270955166,0.7006019670149071,0.40317868146110203
+"Word2Vec + SVM linear (porta de identidade + direção, C=0.0001)",completo,0.8196817913965821,0.800835845437106,0.4035087719298246
+"Word2Vec + Regressão Logística (porta de identidade + direção, C=0.001)",completo,0.8190925162050677,0.8004013113432714,0.40253948157602903

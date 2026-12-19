@@ -1,0 +1,27 @@
+\begin{table}[ht]
+\centering
+\caption{Resultados no teste, apenas pares alterados (média $\pm$ desvio padrão em até 5 sementes; baselines com execução única).}
+\label{tab:resultados}
+\begin{tabular}{lccc}
+\toprule
+Modelo & Acurácia (\%) & F1 macro (\%) & QWK \\
+\midrule
+TF-IDF + Regressão Logística (porta de identidade + direção, C=10) & 80,3 & 80,3 & 0,607 \\
+TF-IDF + SVM linear (porta de identidade + direção, C=1) & 80,1 & 80,1 & 0,603 \\
+Regra: a frase mais curta é a mais simples & 75,2 & 75,2 & 0,509 \\
+Word2Vec + SVM linear (porta de identidade + direção, C=0.0001) & 70,2 & 70,1 & 0,404 \\
+Word2Vec + Regressão Logística (porta de identidade + direção, C=0.001) & 70,1 & 70,1 & 0,403 \\
+\midrule
+BERTimbau & 89,0 $\pm$ 0,8 & 88,9 $\pm$ 0,8 & 0,778 $\pm$ 0,016 \\
+BERTimbau + atributos & 88,7 $\pm$ 0,7 & 88,6 $\pm$ 0,7 & 0,773 $\pm$ 0,015 \\
+BERTimbau + antissimetria (aumento + TTA) & 94,1 $\pm$ 0,8 & 94,0 $\pm$ 0,8 & 0,880 $\pm$ 0,016 \\
+BERTimbau + atributos + antissimetria & 94,1 $\pm$ 0,6 & 94,1 $\pm$ 0,6 & 0,882 $\pm$ 0,011 \\
+BERTimbau + antissimetria (só aumento) & 94,1 $\pm$ 0,5 & 94,1 $\pm$ 0,5 & 0,881 $\pm$ 0,009 \\
+BERTimbau + antissimetria (só TTA) & 93,2 $\pm$ 0,7 & 93,1 $\pm$ 0,7 & 0,863 $\pm$ 0,015 \\
+BERTimbau, 3 classes (entropia cruzada) & 89,2 $\pm$ 1,0 & 90,6 $\pm$ 1,0 & 0,826 $\pm$ 0,019 \\
+BERTimbau, 3 classes (perda ordinal) & 89,4 $\pm$ 0,7 & 90,8 $\pm$ 0,7 & 0,833 $\pm$ 0,013 \\
+BERT multilíngue & 88,6 $\pm$ 1,5 & 88,5 $\pm$ 1,5 & 0,770 $\pm$ 0,031 \\
+BERT multilíngue + antissimetria & 92,6 $\pm$ 0,8 & 92,5 $\pm$ 0,8 & 0,851 $\pm$ 0,016 \\
+\bottomrule
+\end{tabular}
+\end{table}

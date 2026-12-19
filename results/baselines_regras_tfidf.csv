@@ -1,0 +1,15 @@
+modelo,cenario,acuracia,f1_macro,qwk
+"TF-IDF + Regressão Logística (porta de identidade + direção, C=10)",alterados,0.8031189083820662,0.8029272040560946,0.6068652333746856
+"TF-IDF + SVM linear (porta de identidade + direção, C=1)",alterados,0.8011695906432749,0.8009759882546699,0.6029728099427518
+"Regra: idênticas=iguais, resto = frase mais curta é mais simples",alterados,0.7524366471734892,0.75237642766196,0.5094143559044446
+"TF-IDF + Regressão Logística (3 classes, C=100)",alterados,0.38499025341130605,0.5407685098406747,0.4866348793526948
+"Regra: idênticas=iguais, resto ao acaso (média de 5)",alterados,0.49805068226120863,0.4970587440180273,-0.0042668700341957685
+"TF-IDF + SVM linear (3 classes, C=100)",alterados,0.3284600389863548,0.4739769354096227,0.38854438843740347
+Regra: sempre 'iguais',alterados,0.0,0.0,0.0
+"TF-IDF + Regressão Logística (porta de identidade + direção, C=10)",completo,0.8809664113140837,0.8686181360373965,0.6066173896977396
+"TF-IDF + SVM linear (porta de identidade + direção, C=1)",completo,0.8797878609310548,0.8673173255031132,0.6027225123680142
+"Regra: idênticas=iguais, resto = frase mais curta é mais simples",completo,0.850324101355333,0.8349176184413066,0.5076287962642487
+"Regra: idênticas=iguais, resto ao acaso (média de 5)",completo,0.6965232763700648,0.6647058293453515,-0.004120535129966863
+"TF-IDF + Regressão Logística (3 classes, C=100)",completo,0.6281673541543901,0.5918118917724456,0.4870451580783287
+"TF-IDF + SVM linear (3 classes, C=100)",completo,0.5939893930465527,0.5429421747648795,0.388850646689181
+Regra: sempre 'iguais',completo,0.3954036535061874,0.18890765765765768,0.0
